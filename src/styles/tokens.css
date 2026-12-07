@@ -1,0 +1,54 @@
+/* FlexStream IPTV design tokens: slate-navy background, one teal main colour, one amber accent, solid fills, soft 8-12px corners */
+:root {
+  --bg: #0f1a24;
+  --bg-2: #131f2b;
+  --bg-3: #182635;
+  --panel: #172432;
+  --panel-2: #1c2d3d;
+  --surface: #172432;
+  --surface-2: #1c2d3d;
+  --border: rgba(190, 215, 235, 0.14);
+  --border-strong: rgba(190, 215, 235, 0.28);
+
+  --text: #eef3f7;
+  --text-2: #cfdbe5;
+  --muted: #a3b5c4;
+
+  --c1: #0a7a70;        /* main teal (buttons) */
+  --c1-deep: #086259;
+  --c2: #f5b942;        /* amber accent */
+  --c3: #7fe3d6;        /* light teal for text on dark */
+  --c3-soft: #bff3ec;
+  --ink: #0f1a24;
+  --wa: #167a40;
+  --wa-hover: #1a8a49;
+  --danger: #ff9a9a;
+  --warn: #fbbf24;
+
+  --grad: #0a7a70;
+  --grad-warm: #f5b942;
+  --grad-text: #7fe3d6;
+  --shadow: 0 10px 24px -18px rgba(0, 0, 0, 0.7);
+  --glow: 0 0 0 0 transparent;
+  --lift: 0 8px 20px -14px rgba(0, 0, 0, 0.7);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r: 10px;
+  --r-lg: 12px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.2s;
+  --dur-fast: 0.15s;
+
+  color-scheme: dark;
+}
